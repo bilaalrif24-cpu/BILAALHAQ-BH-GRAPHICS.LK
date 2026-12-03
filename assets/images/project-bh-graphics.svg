@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" width="600" height="375">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="600" height="375" fill="#0a1030"/><rect width="600" height="375" fill="url(#g)" opacity=".38"/><rect width="600" height="375" fill="url(#p)"/>
+<g fill="none" stroke="#dfe6ff" stroke-width="2.5" stroke-linejoin="round"><path d="M200 220C230 70 370 70 400 220"/><path d="M130 90H270M330 90H470" stroke-opacity=".5"/><rect x="195" y="215" width="10" height="10" fill="#0a1030"/><rect x="395" y="215" width="10" height="10" fill="#0a1030"/><rect x="295" y="102" width="10" height="10" fill="#0a1030"/><circle cx="130" cy="90" r="6"/><circle cx="470" cy="90" r="6"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#fff"><text x="300.0" y="331" font-size="22" font-weight="600">BH GRAPHICS</text><text x="300.0" y="357" font-size="15" fill="#b9c4ee">Placeholder image, replace with a screenshot</text></g></svg>
